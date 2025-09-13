@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 //This program computes the monthly bill of water for customers.
-//Author: Maria Psomas
+//Author: Badtothebunny
 int main(int argc, char** argv) {
 	int id,last,newest,a,round;
 	float charge,tax,tot,unit;
@@ -58,3 +58,4 @@ int main(int argc, char** argv) {
 		<<"Tax: \t\t\t\t"<<tax<<endl
 		<<"Total amount due: \t\t"<<tot<<endl;
 }
+
